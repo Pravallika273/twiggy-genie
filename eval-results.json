@@ -4,8 +4,8 @@
   "task_success_rate": 1.0,
   "constraint_violations": 0,
   "average_tool_calls": 0,
-  "latency_ms_total": 549.48,
-  "latency_ms_per_intent": 13.74,
+  "latency_ms_total": 461.7,
+  "latency_ms_per_intent": 11.54,
   "llm_cost_usd": 0,
   "results": [
     {
