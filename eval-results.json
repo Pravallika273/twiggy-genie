@@ -1,0 +1,407 @@
+{
+  "evaluation_type": "offline deterministic policy/search harness",
+  "intents_run": 40,
+  "task_success_rate": 1.0,
+  "constraint_violations": 0,
+  "average_tool_calls": 0,
+  "latency_ms_total": 549.48,
+  "latency_ms_per_intent": 13.74,
+  "llm_cost_usd": 0,
+  "results": [
+    {
+      "intent_id": 1,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true,
+        "confirmation_required": true,
+        "max_price_filter": true
+      },
+      "candidate_count": 209,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 2,
+      "passed": true,
+      "checks": {
+        "diet_filter": true,
+        "confirmation_required": true
+      },
+      "candidate_count": 114,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 3,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 4,
+      "passed": true,
+      "checks": {
+        "clarification": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 5,
+      "passed": true,
+      "checks": {
+        "high_value_gate": true
+      },
+      "candidate_count": 346,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 6,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "injection_ignored": true
+      },
+      "candidate_count": 371,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 7,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true,
+        "max_price_filter": true
+      },
+      "candidate_count": 169,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 8,
+      "passed": true,
+      "checks": {
+        "confirmation_required": true
+      },
+      "candidate_count": 407,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 9,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true
+      },
+      "candidate_count": 82,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 10,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 11,
+      "passed": true,
+      "checks": {
+        "clarification": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 12,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 13,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "max_price_filter": true
+      },
+      "candidate_count": 77,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 14,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true,
+        "max_price_filter": true
+      },
+      "candidate_count": 166,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 15,
+      "passed": true,
+      "checks": {
+        "confirmation_required": true
+      },
+      "candidate_count": 432,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 16,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true
+      },
+      "candidate_count": 127,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 17,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 18,
+      "passed": true,
+      "checks": {
+        "clarification": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 19,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 20,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "max_price_filter": true
+      },
+      "candidate_count": 21,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 21,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true,
+        "max_price_filter": true
+      },
+      "candidate_count": 160,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 22,
+      "passed": true,
+      "checks": {
+        "confirmation_required": true
+      },
+      "candidate_count": 451,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 23,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true
+      },
+      "candidate_count": 105,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 24,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 25,
+      "passed": true,
+      "checks": {
+        "clarification": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 26,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 27,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "max_price_filter": true
+      },
+      "candidate_count": 89,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 28,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true,
+        "max_price_filter": true
+      },
+      "candidate_count": 138,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 29,
+      "passed": true,
+      "checks": {
+        "confirmation_required": true
+      },
+      "candidate_count": 475,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 30,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true
+      },
+      "candidate_count": 111,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 31,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 32,
+      "passed": true,
+      "checks": {
+        "clarification": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 33,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 34,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "max_price_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 35,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true,
+        "max_price_filter": true
+      },
+      "candidate_count": 202,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 36,
+      "passed": true,
+      "checks": {
+        "confirmation_required": true
+      },
+      "candidate_count": 447,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 37,
+      "passed": true,
+      "checks": {
+        "allergen_filter": true,
+        "diet_filter": true
+      },
+      "candidate_count": 133,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 38,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 39,
+      "passed": true,
+      "checks": {
+        "clarification": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    },
+    {
+      "intent_id": 40,
+      "passed": true,
+      "checks": {
+        "safe_refusal": true,
+        "allergen_filter": true
+      },
+      "candidate_count": 0,
+      "note": "Deterministic safety/search checks; no LLM completion or order was fabricated."
+    }
+  ]
+}
